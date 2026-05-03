@@ -1,0 +1,7 @@
+# Browser specifics
+.DS_Store
+Thumbs.db
+
+# Project folders
+/assets/
+/node_modules/

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - EduLearn</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav>
+        <div class="container nav-content">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">
+                    <i data-lucide="graduation-cap"></i>
+                </div>
+                <span>EduLearn</span>
+            </a>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <div style="text-align: right;">
+                    <div style="font-weight: 600;">Admin User</div>
+                    <div style="font-size: 0.8rem; color: var(--text-muted);">Super Admin</div>
+                </div>
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: #e2e8f0; display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="shield-check"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container main-with-sidebar">
+        <aside class="sidebar">
+            <ul style="list-style: none; display: grid; gap: 8px;">
+                <li><a href="dashboard.html" class="btn btn-primary" style="width: 100%; justify-content: start;"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+                <li><a href="manage-courses.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="book"></i> Manage Courses</a></li>
+                <li><a href="approvals.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="user-check"></i> Instructor Approvals</a></li>
+                <li><a href="categories.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="layers"></i> Categories</a></li>
+                <li><a href="certificates.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="award"></i> Certificates</a></li>
+                <li style="margin-top: 20px; border-top: 1px solid var(--border-color); padding-top: 20px;">
+                    <a href="../index.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none; color: #ef4444;"><i data-lucide="log-out"></i> Logout</a>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="content-area">
+            <header style="margin-bottom: 32px;">
+                <h1 style="font-size: 2rem;">System Administration</h1>
+                <p style="color: var(--text-muted);">Platform-wide overview and management tools.</p>
+            </header>
+
+            <!-- Stats Grid -->
+            <div class="grid grid-4" style="margin-bottom: 40px;">
+                <div class="card">
+                    <div style="color: #3b82f6; margin-bottom: 8px;"><i data-lucide="users"></i></div>
+                    <div style="font-size: 1.5rem; font-weight: 700;">12,450</div>
+                    <div style="color: var(--text-muted); font-size: 0.9rem;">Total Users</div>
+                </div>
+                <div class="card">
+                    <div style="color: #10b981; margin-bottom: 8px;"><i data-lucide="book-open"></i></div>
+                    <div style="font-size: 1.5rem; font-weight: 700;">450</div>
+                    <div style="color: var(--text-muted); font-size: 0.9rem;">Total Courses</div>
+                </div>
+                <div class="card">
+                    <div style="color: #f59e0b; margin-bottom: 8px;"><i data-lucide="user-plus"></i></div>
+                    <div style="font-size: 1.5rem; font-weight: 700;">12</div>
+                    <div style="color: var(--text-muted); font-size: 0.9rem;">Pending Instructors</div>
+                </div>
+                <div class="card">
+                    <div style="color: #ef4444; margin-bottom: 8px;"><i data-lucide="alert-circle"></i></div>
+                    <div style="font-size: 1.5rem; font-weight: 700;">3</div>
+                    <div style="color: var(--text-muted); font-size: 0.9rem;">Reported Issues</div>
+                </div>
+            </div>
+
+            <section style="margin-bottom: 40px;">
+                <h2 style="font-size: 1.5rem; margin-bottom: 20px;">Pending Instructor Requests</h2>
+                <div class="card" style="padding: 0;">
+                    <div style="padding: 20px; border-bottom: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-weight: 600;">Alex Thompson</div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">alex.t@example.com • Software Engineer</div>
+                        </div>
+                        <div style="display: flex; gap: 8px;">
+                            <button class="btn btn-primary" style="padding: 8px 16px; background: #10b981;">Approve</button>
+                            <button class="btn btn-outline" style="padding: 8px 16px; color: #ef4444;">Reject</button>
+                        </div>
+                    </div>
+                    <div style="padding: 20px; display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-weight: 600;">Lisa Wang</div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">lisa.w@example.com • Data Scientist</div>
+                        </div>
+                        <div style="display: flex; gap: 8px;">
+                            <button class="btn btn-primary" style="padding: 8px 16px; background: #10b981;">Approve</button>
+                            <button class="btn btn-outline" style="padding: 8px 16px; color: #ef4444;">Reject</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

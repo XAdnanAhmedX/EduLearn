@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Catalog - EduLearn</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav>
+        <div class="container nav-content">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">
+                    <i data-lucide="graduation-cap"></i>
+                </div>
+                <span>EduLearn</span>
+            </a>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <div style="text-align: right;">
+                    <div style="font-weight: 600;">John Doe</div>
+                    <div style="font-size: 0.8rem; color: var(--text-muted);">Student</div>
+                </div>
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: #e2e8f0; display: flex; align-items: center; justify-content: center;">
+                    <i data-lucide="user"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container main-with-sidebar">
+        <aside class="sidebar">
+            <ul style="list-style: none; display: grid; gap: 8px;">
+                <li><a href="dashboard.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+                <li><a href="catalog.html" class="btn btn-primary" style="width: 100%; justify-content: start;"><i data-lucide="search"></i> Course Catalog</a></li>
+                <li><a href="my-courses.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="book-open"></i> My Courses</a></li>
+                <li><a href="assignments.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="file-text"></i> Assignments</a></li>
+                <li><a href="certificates.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="award"></i> Certificates</a></li>
+            </ul>
+        </aside>
+
+        <main class="content-area">
+            <header style="margin-bottom: 32px;">
+                <h1 style="font-size: 2rem;">Explore Courses</h1>
+                <p style="color: var(--text-muted);">Discover new skills and advance your career.</p>
+            </header>
+
+            <div style="display: flex; gap: 16px; margin-bottom: 32px;">
+                <div class="card" style="flex: 1; padding: 12px 20px; display: flex; align-items: center; gap: 12px;">
+                    <i data-lucide="search" style="color: var(--text-muted);"></i>
+                    <input type="text" placeholder="Search for courses, topics, or instructors..." style="border: none; outline: none; width: 100%; font-size: 1rem;">
+                </div>
+                <button class="btn btn-outline"><i data-lucide="sliders-horizontal"></i> Filters</button>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="card" style="padding: 0; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?w=400" alt="Course" style="width: 100%; height: 160px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <span style="font-size: 0.8rem; color: #10b981; font-weight: 600;">Data Science</span>
+                        <h4 style="margin: 8px 0;">Python for Data Analysis</h4>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">Master NumPy, Pandas, and Matplotlib for data insights.</p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                            <div style="display: flex; align-items: center; gap: 4px; font-size: 0.9rem; font-weight: 600;">
+                                <i data-lucide="star" style="color: #f59e0b; width: 16px;"></i> 4.9
+                            </div>
+                            <div style="font-size: 0.9rem; color: var(--text-muted);">1,250 students</div>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; justify-content: center;">Enroll Now</button>
+                    </div>
+                </div>
+                <!-- More course cards... -->
+            </div>
+        </main>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
