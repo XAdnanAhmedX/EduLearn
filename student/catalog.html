@@ -8,74 +8,120 @@
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
-    <nav>
+    <!-- Top Navbar -->
+    <nav class="navbar">
         <div class="container nav-content">
             <a href="../index.html" class="logo">
-                <div class="logo-icon">
-                    <i data-lucide="graduation-cap"></i>
-                </div>
+                <div class="logo-box"><i data-lucide="graduation-cap"></i></div>
                 <span>EduLearn</span>
             </a>
-            <div style="display: flex; align-items: center; gap: 20px;">
-                <div style="text-align: right;">
-                    <div style="font-weight: 600;">John Doe</div>
-                    <div style="font-size: 0.8rem; color: var(--text-muted);">Student</div>
+            <div class="user-profile flex-between" style="gap: 15px;">
+                <div class="text-right">
+                    <div style="font-weight: 700;">John Doe</div>
+                    <div class="stat-label">Student Account</div>
                 </div>
-                <div style="width: 40px; height: 40px; border-radius: 50%; background: #e2e8f0; display: flex; align-items: center; justify-content: center;">
-                    <i data-lucide="user"></i>
-                </div>
+                <div class="stat-icon" style="background: var(--border-color);"><i data-lucide="user"></i></div>
             </div>
         </div>
     </nav>
 
-    <div class="container main-with-sidebar">
+    <div class="container dashboard-container">
+        <!-- Sidebar Navigation -->
         <aside class="sidebar">
-            <ul style="list-style: none; display: grid; gap: 8px;">
-                <li><a href="dashboard.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
-                <li><a href="catalog.html" class="btn btn-primary" style="width: 100%; justify-content: start;"><i data-lucide="search"></i> Course Catalog</a></li>
-                <li><a href="my-courses.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="book-open"></i> My Courses</a></li>
-                <li><a href="assignments.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="file-text"></i> Assignments</a></li>
-                <li><a href="certificates.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="award"></i> Certificates</a></li>
+            <ul class="sidebar-menu">
+                <li class="sidebar-item">
+                    <a href="dashboard.html" class="sidebar-link">
+                        <i data-lucide="layout-dashboard"></i> Dashboard
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="catalog.html" class="sidebar-link active">
+                        <i data-lucide="search"></i> Course Catalog
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="my-courses.html" class="sidebar-link">
+                        <i data-lucide="book-open"></i> My Courses
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="assignments.html" class="sidebar-link">
+                        <i data-lucide="file-text"></i> Assignments
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="certificates.html" class="sidebar-link">
+                        <i data-lucide="award"></i> Certificates
+                    </a>
+                </li>
+                <li class="sidebar-item mt-20" style="border-top: 1px solid var(--border-color); padding-top: 10px;">
+                    <a href="../index.html" class="sidebar-link btn-danger">
+                        <i data-lucide="log-out"></i> Logout
+                    </a>
+                </li>
             </ul>
         </aside>
 
-        <main class="content-area">
-            <header style="margin-bottom: 32px;">
-                <h1 style="font-size: 2rem;">Explore Courses</h1>
-                <p style="color: var(--text-muted);">Discover new skills and advance your career.</p>
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="mb-20">
+                <h1>Explore Courses</h1>
+                <p class="stat-label">Find the perfect course to upgrade your skills.</p>
             </header>
 
-            <div style="display: flex; gap: 16px; margin-bottom: 32px;">
-                <div class="card" style="flex: 1; padding: 12px 20px; display: flex; align-items: center; gap: 12px;">
-                    <i data-lucide="search" style="color: var(--text-muted);"></i>
-                    <input type="text" placeholder="Search for courses, topics, or instructors..." style="border: none; outline: none; width: 100%; font-size: 1rem;">
+            <!-- Search and Filter Bar -->
+            <div class="flex-between mb-20" style="gap: 20px;">
+                <div class="card flex-between" style="flex: 1; padding: 12px 20px; gap: 15px;">
+                    <i data-lucide="search" class="stat-label"></i>
+                    <input type="text" placeholder="Search courses, instructors, or categories..." style="border: none; outline: none; width: 100%; font-size: 1rem;">
                 </div>
                 <button class="btn btn-outline"><i data-lucide="sliders-horizontal"></i> Filters</button>
             </div>
 
-            <div class="grid grid-3">
-                <div class="card" style="padding: 0; overflow: hidden;">
-                    <img src="https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?w=400" alt="Course" style="width: 100%; height: 160px; object-fit: cover;">
-                    <div style="padding: 20px;">
-                        <span style="font-size: 0.8rem; color: #10b981; font-weight: 600;">Data Science</span>
-                        <h4 style="margin: 8px 0;">Python for Data Analysis</h4>
-                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">Master NumPy, Pandas, and Matplotlib for data insights.</p>
-                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-                            <div style="display: flex; align-items: center; gap: 4px; font-size: 0.9rem; font-weight: 600;">
-                                <i data-lucide="star" style="color: #f59e0b; width: 16px;"></i> 4.9
+            <!-- Course Grid -->
+            <div class="course-grid">
+                <!-- Course Card 1 -->
+                <div class="card course-card">
+                    <img src="https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?w=400" class="course-thumb" alt="Course Thumbnail">
+                    <div class="course-info">
+                        <span class="category-tag">Data Science</span>
+                        <h3 class="mb-20">Python for Data Analysis</h3>
+                        <p class="stat-label mb-20">Learn how to analyze complex data sets using industry-standard tools.</p>
+                        
+                        <div class="flex-between mb-20">
+                            <div style="font-weight: 700; display: flex; align-items: center; gap: 5px;">
+                                <i data-lucide="star" style="color: var(--warning-yellow); width: 16px;"></i> 4.9
                             </div>
-                            <div style="font-size: 0.9rem; color: var(--text-muted);">1,250 students</div>
+                            <div class="stat-label">1,250 Students</div>
                         </div>
-                        <button class="btn btn-primary" style="width: 100%; justify-content: center;">Enroll Now</button>
+                        
+                        <button class="btn btn-primary btn-full" onclick="alert('Enrolled Successfully!')">Enroll Now</button>
                     </div>
                 </div>
-                <!-- More course cards... -->
+
+                <!-- Course Card 2 -->
+                <div class="card course-card">
+                    <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=400" class="course-thumb" alt="Course Thumbnail">
+                    <div class="course-info">
+                        <span class="category-tag">Design</span>
+                        <h3 class="mb-20">UI/UX Design Masterclass</h3>
+                        <p class="stat-label mb-20">Master the art of creating stunning and user-friendly interfaces.</p>
+                        
+                        <div class="flex-between mb-20">
+                            <div style="font-weight: 700; display: flex; align-items: center; gap: 5px;">
+                                <i data-lucide="star" style="color: var(--warning-yellow); width: 16px;"></i> 4.8
+                            </div>
+                            <div class="stat-label">850 Students</div>
+                        </div>
+                        
+                        <button class="btn btn-primary btn-full" onclick="alert('Enrolled Successfully!')">Enroll Now</button>
+                    </div>
+                </div>
             </div>
         </main>
     </div>
 
-    <script>
-        lucide.createIcons();
-    </script>
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
 </body>
 </html>

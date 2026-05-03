@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Assignments - EduLearn</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="../index.html" class="logo">
+                <div class="logo-box"><i data-lucide="graduation-cap"></i></div>
+                <span>EduLearn</span>
+            </a>
+            <div class="user-profile flex-between" style="gap: 15px;">
+                <div class="text-right">
+                    <div style="font-weight: 700;">John Doe</div>
+                    <div class="stat-label">Student Account</div>
+                </div>
+                <div class="stat-icon" style="background: var(--border-color);"><i data-lucide="user"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container dashboard-container">
+        <aside class="sidebar">
+            <ul class="sidebar-menu">
+                <li class="sidebar-item"><a href="dashboard.html" class="sidebar-link"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+                <li class="sidebar-item"><a href="catalog.html" class="sidebar-link"><i data-lucide="search"></i> Course Catalog</a></li>
+                <li class="sidebar-item"><a href="my-courses.html" class="sidebar-link"><i data-lucide="book-open"></i> My Courses</a></li>
+                <li class="sidebar-item"><a href="assignments.html" class="sidebar-link active"><i data-lucide="file-text"></i> Assignments</a></li>
+                <li class="sidebar-item"><a href="certificates.html" class="sidebar-link"><i data-lucide="award"></i> Certificates</a></li>
+                <li class="sidebar-item mt-20"><a href="../index.html" class="sidebar-link btn-danger"><i data-lucide="log-out"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header class="mb-20">
+                <h1>Assignments</h1>
+                <p class="stat-label">Track and submit your coursework here.</p>
+            </header>
+
+            <div class="card list-container">
+                <div class="list-item" style="background: #f8fafc; font-weight: 700;">
+                    <span>Task Name</span>
+                    <span>Deadline</span>
+                    <span>Status</span>
+                    <span>Action</span>
+                </div>
+                <div class="list-item">
+                    <div>
+                        <div style="font-weight: 600;">Build a Todo App</div>
+                        <div class="stat-label">Advanced JavaScript</div>
+                    </div>
+                    <div class="stat-label">April 15, 2026</div>
+                    <span style="color: var(--error-red); font-weight: 700;">PENDING</span>
+                    <button class="btn btn-primary" onclick="alert('Submission form coming soon!')">Submit Now</button>
+                </div>
+                <div class="list-item">
+                    <div>
+                        <div style="font-weight: 600;">Layout with CSS Grid</div>
+                        <div class="stat-label">Web Design Basics</div>
+                    </div>
+                    <div class="stat-label">April 10, 2026</div>
+                    <span style="color: var(--success-green); font-weight: 700;">GRADED (95/100)</span>
+                    <button class="btn btn-outline">View Feedback</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+</html>

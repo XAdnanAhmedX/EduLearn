@@ -6,100 +6,112 @@
     <title>Upload Content - EduLearn</title>
     <link rel="stylesheet" href="../css/styles.css">
     <script src="https://unpkg.com/lucide@latest"></script>
-    <style>
-        .upload-zone {
-            border: 2px dashed var(--border-color);
-            border-radius: 16px;
-            padding: 60px;
-            text-align: center;
-            background: #f8fafc;
-            cursor: pointer;
-            transition: all 0.2s;
-            margin-bottom: 32px;
-        }
-        .upload-zone:hover {
-            border-color: #2563eb;
-            background: #eff6ff;
-        }
-    </style>
 </head>
 <body>
-    <nav>
+    <!-- Top Navbar -->
+    <nav class="navbar">
         <div class="container nav-content">
             <a href="../index.html" class="logo">
-                <div class="logo-icon">
-                    <i data-lucide="graduation-cap"></i>
-                </div>
+                <div class="logo-box"><i data-lucide="graduation-cap"></i></div>
                 <span>EduLearn</span>
             </a>
-            <div style="display: flex; align-items: center; gap: 20px;">
-                <div style="text-align: right;">
-                    <div style="font-weight: 600;">Sarah Smith</div>
-                    <div style="font-size: 0.8rem; color: var(--text-muted);">Instructor</div>
+            <div class="user-profile flex-between" style="gap: 15px;">
+                <div class="text-right">
+                    <div style="font-weight: 700;">Sarah Smith</div>
+                    <div class="stat-label">Verified Instructor</div>
                 </div>
+                <div class="stat-icon" style="background: var(--border-color);"><i data-lucide="user"></i></div>
             </div>
         </div>
     </nav>
 
-    <div class="container main-with-sidebar">
+    <div class="container dashboard-container">
+        <!-- Sidebar Navigation -->
         <aside class="sidebar">
-            <ul style="list-style: none; display: grid; gap: 8px;">
-                <li><a href="dashboard.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
-                <li><a href="courses.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="book-open"></i> My Courses</a></li>
-                <li><a href="upload.html" class="btn btn-primary" style="width: 100%; justify-content: start;"><i data-lucide="upload-cloud"></i> Upload Content</a></li>
+            <ul class="sidebar-menu">
+                <li class="sidebar-item">
+                    <a href="dashboard.html" class="sidebar-link">
+                        <i data-lucide="layout-dashboard"></i> Dashboard
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="courses.html" class="sidebar-link">
+                        <i data-lucide="book-open"></i> My Courses
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="upload.html" class="sidebar-link active">
+                        <i data-lucide="upload-cloud"></i> Upload Content
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="create-quiz.html" class="sidebar-link">
+                        <i data-lucide="plus-circle"></i> Create Quiz
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="grading.html" class="sidebar-link">
+                        <i data-lucide="check-square"></i> Mark Submissions
+                    </a>
+                </li>
+                <li class="sidebar-item mt-20" style="border-top: 1px solid var(--border-color); padding-top: 10px;">
+                    <a href="../index.html" class="sidebar-link btn-danger">
+                        <i data-lucide="log-out"></i> Logout
+                    </a>
+                </li>
             </ul>
         </aside>
 
-        <main class="content-area">
-            <header style="margin-bottom: 32px;">
-                <h1 style="font-size: 2rem;">Upload Course Material</h1>
-                <p style="color: var(--text-muted);">Add new videos, PDFs, or assignments to your courses.</p>
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="mb-20">
+                <h1>Upload Course Material</h1>
+                <p class="stat-label">Add new lessons or resources to your assigned courses.</p>
             </header>
 
-            <div class="card">
-                <div class="upload-zone">
-                    <i data-lucide="cloud-upload" style="width: 64px; height: 64px; color: #2563eb; margin-bottom: 16px;"></i>
-                    <h3>Click or drag files to upload</h3>
-                    <p style="color: var(--text-muted); margin-top: 8px;">Support for MP4, PDF, and Markdown files (Max 500MB)</p>
+            <div class="card" style="max-width: 800px;">
+                <div id="dropZone" class="card text-center mb-20" style="border: 2px dashed var(--border-color); padding: 40px; cursor: pointer; background: #f8fafc;">
+                    <i data-lucide="cloud-upload" style="width: 48px; height: 48px; color: var(--primary-blue); margin-bottom: 10px;"></i>
+                    <h3>Select or Drag Files</h3>
+                    <p class="stat-label">MP4, PDF, or Zip files (Max 500MB)</p>
                 </div>
 
-                <form style="display: grid; gap: 20px;">
-                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
-                        <div>
-                            <label style="display: block; font-weight: 600; margin-bottom: 8px;">Select Course</label>
-                            <select style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: var(--radius);">
+                <form onsubmit="event.preventDefault(); alert('Content Published Successfully!');">
+                    <div class="grid grid-2 mb-20" style="gap: 20px;">
+                        <div class="form-field">
+                            <label>Assigned Course</label>
+                            <select class="form-input">
                                 <option>Advanced JavaScript Programming</option>
-                                <option>React Fundamentals</option>
+                                <option>Web Design Masterclass</option>
                             </select>
                         </div>
-                        <div>
-                            <label style="display: block; font-weight: 600; margin-bottom: 8px;">Content Type</label>
-                            <select style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: var(--radius);">
+                        <div class="form-field">
+                            <label>Content Category</label>
+                            <select class="form-input">
                                 <option>Video Lesson</option>
-                                <option>PDF Resource</option>
+                                <option>Reading Material (PDF)</option>
                                 <option>Assignment Brief</option>
+                                <option>Resource Link</option>
                             </select>
                         </div>
                     </div>
-                    <div>
-                        <label style="display: block; font-weight: 600; margin-bottom: 8px;">Title</label>
-                        <input type="text" placeholder="e.g. Introduction to Hooks" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: var(--radius);">
+                    <div class="form-field">
+                        <label>Lesson Title</label>
+                        <input type="text" class="form-input" placeholder="e.g. Understanding ES6 Modules">
                     </div>
-                    <div>
-                        <label style="display: block; font-weight: 600; margin-bottom: 8px;">Description</label>
-                        <textarea rows="4" placeholder="What will students learn in this lesson?" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: var(--radius);"></textarea>
+                    <div class="form-field">
+                        <label>Description / Learning Objectives</label>
+                        <textarea class="form-input" rows="4" placeholder="Briefly describe what this content covers..."></textarea>
                     </div>
                     <div style="display: flex; gap: 12px; justify-content: flex-end;">
-                        <button type="button" class="btn btn-outline">Cancel</button>
-                        <button type="submit" class="btn btn-primary">Publish Content</button>
+                        <a href="dashboard.html" class="btn btn-outline">Discard</a>
+                        <button type="submit" class="btn btn-primary">Publish to Course</button>
                     </div>
                 </form>
             </div>
         </main>
     </div>
 
-    <script>
-        lucide.createIcons();
-    </script>
+    <script src="../js/main.js"></script>
 </body>
 </html>

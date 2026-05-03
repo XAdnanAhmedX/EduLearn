@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructor Approvals - Admin Portal</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="../index.html" class="logo">
+                <div class="logo-box"><i data-lucide="graduation-cap"></i></div>
+                <span>EduLearn</span>
+            </a>
+            <div class="user-profile flex-between" style="gap: 15px;">
+                <div class="text-right">
+                    <div style="font-weight: 700;">Admin User</div>
+                    <div class="stat-label">System Administrator</div>
+                </div>
+                <div class="stat-icon" style="background: var(--border-color);"><i data-lucide="shield"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container dashboard-container">
+        <aside class="sidebar">
+            <ul class="sidebar-menu">
+                <li class="sidebar-item"><a href="dashboard.html" class="sidebar-link"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+                <li class="sidebar-item"><a href="manage-courses.html" class="sidebar-link"><i data-lucide="book"></i> Manage Courses</a></li>
+                <li class="sidebar-item"><a href="approvals.html" class="sidebar-link active"><i data-lucide="user-check"></i> Instructor Approvals</a></li>
+                <li class="sidebar-item"><a href="categories.html" class="sidebar-link"><i data-lucide="layers"></i> Categories</a></li>
+                <li class="sidebar-item"><a href="certificates.html" class="sidebar-link"><i data-lucide="award"></i> Certificates</a></li>
+                <li class="sidebar-item mt-20"><a href="../index.html" class="sidebar-link btn-danger"><i data-lucide="log-out"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header class="mb-20">
+                <h1>Instructor Approvals</h1>
+                <p class="stat-label">Review and approve new instructor applications.</p>
+            </header>
+
+            <div class="card list-container">
+                <div class="list-item" style="background: #f8fafc; font-weight: 700;">
+                    <span>Instructor</span>
+                    <span>Expertise</span>
+                    <span>Applied Date</span>
+                    <span>Action</span>
+                </div>
+                <div class="list-item">
+                    <div>
+                        <div style="font-weight: 600;">Alex Thompson</div>
+                        <div class="stat-label">alex.t@example.com</div>
+                    </div>
+                    <div class="stat-label">Software Engineering</div>
+                    <div class="stat-label">April 05, 2026</div>
+                    <div style="display: flex; gap: 10px;">
+                        <button class="btn btn-primary" onclick="alert('Instructor Approved!')">Approve</button>
+                        <button class="btn btn-outline btn-danger" onclick="alert('Request Denied')">Reject</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+</html>

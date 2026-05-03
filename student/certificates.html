@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Certificates - EduLearn</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="../index.html" class="logo">
+                <div class="logo-box"><i data-lucide="graduation-cap"></i></div>
+                <span>EduLearn</span>
+            </a>
+            <div class="user-profile flex-between" style="gap: 15px;">
+                <div class="text-right">
+                    <div style="font-weight: 700;">John Doe</div>
+                    <div class="stat-label">Student Account</div>
+                </div>
+                <div class="stat-icon" style="background: var(--border-color);"><i data-lucide="user"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container dashboard-container">
+        <aside class="sidebar">
+            <ul class="sidebar-menu">
+                <li class="sidebar-item"><a href="dashboard.html" class="sidebar-link"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+                <li class="sidebar-item"><a href="catalog.html" class="sidebar-link"><i data-lucide="search"></i> Course Catalog</a></li>
+                <li class="sidebar-item"><a href="my-courses.html" class="sidebar-link"><i data-lucide="book-open"></i> My Courses</a></li>
+                <li class="sidebar-item"><a href="assignments.html" class="sidebar-link"><i data-lucide="file-text"></i> Assignments</a></li>
+                <li class="sidebar-item"><a href="certificates.html" class="sidebar-link active"><i data-lucide="award"></i> Certificates</a></li>
+                <li class="sidebar-item mt-20"><a href="../index.html" class="sidebar-link btn-danger"><i data-lucide="log-out"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header class="mb-20">
+                <h1>My Achievements</h1>
+                <p class="stat-label">View and download your earned certificates.</p>
+            </header>
+
+            <div class="course-grid">
+                <!-- Issued Certificate -->
+                <div class="card text-center" style="padding: 40px; border-top: 4px solid var(--success-green);">
+                    <div class="stat-icon" style="background: #f0fdf4; color: var(--success-green); margin: 0 auto 20px; width: 80px; height: 80px;">
+                        <i data-lucide="award" style="width: 40px; height: 40px;"></i>
+                    </div>
+                    <h3>Business Strategy Fundamentals</h3>
+                    <p class="stat-label">Completed on March 20, 2026</p>
+                    <span style="display: inline-block; margin-top: 10px; padding: 4px 12px; background: #dcfce7; color: #15803d; border-radius: 20px; font-size: 0.75rem; font-weight: 700;">ISSUED</span>
+                    <button class="btn btn-primary btn-full mt-20" onclick="alert('Downloading Certificate...')"><i data-lucide="download"></i> Download PDF</button>
+                </div>
+
+                <!-- Pending Certificate -->
+                <div class="card text-center" style="padding: 40px; border-top: 4px solid var(--warning-yellow); opacity: 0.8;">
+                    <div class="stat-icon" style="background: #fffbeb; color: var(--warning-yellow); margin: 0 auto 20px; width: 80px; height: 80px;">
+                        <i data-lucide="clock" style="width: 40px; height: 40px;"></i>
+                    </div>
+                    <h3>Advanced JavaScript Programming</h3>
+                    <p class="stat-label">Course Finished: Today</p>
+                    <span style="display: inline-block; margin-top: 10px; padding: 4px 12px; background: #fef9c3; color: #92400e; border-radius: 20px; font-size: 0.75rem; font-weight: 700;">AWAITING APPROVAL</span>
+                    <button class="btn btn-outline btn-full mt-20" disabled title="Awaiting Admin Review">Not Available Yet</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+</html>

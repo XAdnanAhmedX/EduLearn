@@ -8,116 +8,141 @@
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
-    <nav>
+    <!-- Top Navbar -->
+    <nav class="navbar">
         <div class="container nav-content">
             <a href="../index.html" class="logo">
-                <div class="logo-icon">
-                    <i data-lucide="graduation-cap"></i>
-                </div>
+                <div class="logo-box"><i data-lucide="graduation-cap"></i></div>
                 <span>EduLearn</span>
             </a>
-            <div style="display: flex; align-items: center; gap: 20px;">
-                <div style="text-align: right;">
-                    <div style="font-weight: 600;">John Doe</div>
-                    <div style="font-size: 0.8rem; color: var(--text-muted);">Student</div>
+            <div class="user-profile flex-between" style="gap: 15px;">
+                <div class="text-right">
+                    <div style="font-weight: 700;">John Doe</div>
+                    <div class="stat-label">Student Account</div>
                 </div>
-                <div style="width: 40px; height: 40px; border-radius: 50%; background: #e2e8f0; display: flex; align-items: center; justify-content: center;">
-                    <i data-lucide="user"></i>
-                </div>
+                <div class="stat-icon" style="background: var(--border-color);"><i data-lucide="user"></i></div>
             </div>
         </div>
     </nav>
 
-    <div class="container main-with-sidebar">
+    <div class="container dashboard-container">
+        <!-- Sidebar Navigation -->
         <aside class="sidebar">
-            <ul style="list-style: none; display: grid; gap: 8px;">
-                <li><a href="dashboard.html" class="btn btn-primary" style="width: 100%; justify-content: start; background: var(--primary-gradient);"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
-                <li><a href="catalog.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="search"></i> Course Catalog</a></li>
-                <li><a href="my-courses.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="book-open"></i> My Courses</a></li>
-                <li><a href="assignments.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="file-text"></i> Assignments</a></li>
-                <li><a href="certificates.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none;"><i data-lucide="award"></i> Certificates</a></li>
-                <li style="margin-top: 20px; border-top: 1px solid var(--border-color); padding-top: 20px;">
-                    <a href="../index.html" class="btn btn-outline" style="width: 100%; justify-content: start; border: none; color: #ef4444;"><i data-lucide="log-out"></i> Logout</a>
+            <ul class="sidebar-menu">
+                <li class="sidebar-item">
+                    <a href="dashboard.html" class="sidebar-link active">
+                        <i data-lucide="layout-dashboard"></i> Dashboard
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="catalog.html" class="sidebar-link">
+                        <i data-lucide="search"></i> Course Catalog
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="my-courses.html" class="sidebar-link">
+                        <i data-lucide="book-open"></i> My Courses
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="assignments.html" class="sidebar-link">
+                        <i data-lucide="file-text"></i> Assignments
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="certificates.html" class="sidebar-link">
+                        <i data-lucide="award"></i> Certificates
+                    </a>
+                </li>
+                <li class="sidebar-item mt-20" style="border-top: 1px solid var(--border-color); padding-top: 10px;">
+                    <a href="../index.html" class="sidebar-link btn-danger">
+                        <i data-lucide="log-out"></i> Logout
+                    </a>
                 </li>
             </ul>
         </aside>
 
-        <main class="content-area">
-            <header style="margin-bottom: 32px;">
-                <h1 style="font-size: 2rem;">Welcome back, John! 👋</h1>
-                <p style="color: var(--text-muted);">You have 2 assignments due this week. Keep it up!</p>
+        <!-- Main Dashboard Content -->
+        <main class="main-content">
+            <header class="mb-20">
+                <h1>Welcome back, John! 👋</h1>
+                <p class="stat-label">Ready to continue your learning journey?</p>
             </header>
 
-            <!-- Stats Grid -->
-            <div class="grid grid-4" style="margin-bottom: 40px;">
-                <div class="card" style="display: flex; flex-direction: column; gap: 8px;">
-                    <div style="color: #3b82f6;"><i data-lucide="book-open"></i></div>
-                    <div style="font-size: 1.5rem; font-weight: 700;">3</div>
-                    <div style="color: var(--text-muted); font-size: 0.9rem;">Enrolled Courses</div>
+            <!-- Learning Statistics -->
+            <div class="stats-grid">
+                <div class="card stat-card">
+                    <div class="stat-icon" style="background: #eff6ff; color: #2563eb;"><i data-lucide="book-open"></i></div>
+                    <div class="stat-value">3</div>
+                    <div class="stat-label">Active Courses</div>
                 </div>
-                <div class="card" style="display: flex; flex-direction: column; gap: 8px;">
-                    <div style="color: #10b981;"><i data-lucide="clock"></i></div>
-                    <div style="font-size: 1.5rem; font-weight: 700;">42h</div>
-                    <div style="color: var(--text-muted); font-size: 0.9rem;">Learning Time</div>
+                <div class="card stat-card">
+                    <div class="stat-icon" style="background: #f0fdf4; color: #10b981;"><i data-lucide="clock"></i></div>
+                    <div class="stat-value">42h</div>
+                    <div class="stat-label">Learning Time</div>
                 </div>
-                <div class="card" style="display: flex; flex-direction: column; gap: 8px;">
-                    <div style="color: #f59e0b;"><i data-lucide="award"></i></div>
-                    <div style="font-size: 1.5rem; font-weight: 700;">1</div>
-                    <div style="color: var(--text-muted); font-size: 0.9rem;">Certificates</div>
+                <div class="card stat-card">
+                    <div class="stat-icon" style="background: #fffbeb; color: #f59e0b;"><i data-lucide="award"></i></div>
+                    <div class="stat-value">1</div>
+                    <div class="stat-label">Certificates</div>
                 </div>
-                <div class="card" style="display: flex; flex-direction: column; gap: 8px;">
-                    <div style="color: #8b5cf6;"><i data-lucide="flame"></i></div>
-                    <div style="font-size: 1.5rem; font-weight: 700;">7 Days</div>
-                    <div style="color: var(--text-muted); font-size: 0.9rem;">Streak</div>
+                <div class="card stat-card">
+                    <div class="stat-icon" style="background: #faf5ff; color: #7c3aed;"><i data-lucide="flame"></i></div>
+                    <div class="stat-value">7 Days</div>
+                    <div class="stat-label">Study Streak</div>
                 </div>
             </div>
 
-            <section style="margin-bottom: 40px;">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
-                    <h2 style="font-size: 1.5rem;">Continue Learning</h2>
-                    <a href="my-courses.html" style="color: #2563eb; text-decoration: none; font-weight: 600;">View All</a>
+            <!-- Recently Accessed Course -->
+            <section class="mb-20">
+                <div class="flex-between mb-20">
+                    <h2>Continue Learning</h2>
+                    <a href="my-courses.html" class="stat-label" style="text-decoration: underline;">View All My Courses</a>
                 </div>
-                <div class="grid grid-3">
-                    <div class="card" style="padding: 0; overflow: hidden;">
-                        <img src="https://images.unsplash.com/photo-1675495277087-10598bf7bcd1?w=400" alt="Course" style="width: 100%; height: 160px; object-fit: cover;">
-                        <div style="padding: 20px;">
-                            <span style="font-size: 0.8rem; color: #2563eb; font-weight: 600;">Programming</span>
-                            <h4 style="margin: 8px 0;">Advanced JavaScript</h4>
+                
+                <div class="course-grid">
+                    <div class="card course-card">
+                        <img src="https://images.unsplash.com/photo-1675495277087-10598bf7bcd1?w=400" class="course-thumb" alt="Course Image">
+                        <div class="course-info">
+                            <span class="category-tag">Programming</span>
+                            <h3 class="mb-20">Advanced JavaScript</h3>
+                            
                             <div class="progress-container">
                                 <div class="progress-bar" style="width: 45%;"></div>
                             </div>
-                            <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted); margin-bottom: 16px;">
+                            <div class="flex-between stat-label mb-20">
                                 <span>45% Complete</span>
                                 <span>12/24 Lessons</span>
                             </div>
-                            <a href="course-viewer.html" class="btn btn-primary" style="width: 100%; justify-content: center;">Resume Course</a>
+                            
+                            <a href="course-viewer.html" class="btn btn-primary btn-full">Resume Course</a>
                         </div>
                     </div>
-                    <!-- Add more course cards as needed -->
                 </div>
             </section>
 
+            <!-- Upcoming Deadlines -->
             <section>
-                <h2 style="font-size: 1.5rem; margin-bottom: 20px;">Upcoming Deadlines</h2>
-                <div class="card" style="padding: 0;">
-                    <div style="padding: 20px; border-bottom: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center;">
+                <h2 class="mb-20">Upcoming Deadlines</h2>
+                <div class="card list-container">
+                    <div class="list-item">
                         <div>
                             <div style="font-weight: 600;">Build a Todo App</div>
-                            <div style="font-size: 0.8rem; color: var(--text-muted);">JavaScript Advanced</div>
+                            <div class="stat-label">Course: JS Advanced Fundamentals</div>
                         </div>
-                        <div style="text-align: right;">
-                            <div style="color: #ef4444; font-weight: 600;">Due in 2 days</div>
-                            <div style="font-size: 0.8rem; color: var(--text-muted);">April 15, 2026</div>
+                        <div class="text-right">
+                            <div style="color: var(--error-red); font-weight: 700;">Due in 2 days</div>
+                            <div class="stat-label">April 15, 2026</div>
                         </div>
                     </div>
-                    <div style="padding: 20px; display: flex; justify-content: space-between; align-items: center;">
+                    <div class="list-item">
                         <div>
                             <div style="font-weight: 600;">API Integration Project</div>
-                            <div style="font-size: 0.8rem; color: var(--text-muted);">Backend Fundamentals</div>
+                            <div class="stat-label">Course: Backend with Node.js</div>
                         </div>
-                        <div style="text-align: right;">
-                            <div style="color: #f59e0b; font-weight: 600;">Due in 5 days</div>
-                            <div style="font-size: 0.8rem; color: var(--text-muted);">April 18, 2026</div>
+                        <div class="text-right">
+                            <div style="color: var(--warning-yellow); font-weight: 700;">Due in 5 days</div>
+                            <div class="stat-label">April 18, 2026</div>
                         </div>
                     </div>
                 </div>
@@ -125,8 +150,7 @@
         </main>
     </div>
 
-    <script>
-        lucide.createIcons();
-    </script>
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
 </body>
 </html>

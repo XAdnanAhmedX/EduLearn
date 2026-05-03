@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Started - EduLearn</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <div class="logo-box"><i data-lucide="graduation-cap"></i></div>
+                <span>EduLearn</span>
+            </a>
+            <a href="login.html" class="btn btn-outline">Sign In</a>
+        </div>
+    </nav>
+
+    <div class="auth-page">
+        <div class="card auth-form-card">
+            <div class="text-center mb-20">
+                <h2>Create Your Account</h2>
+                <p class="stat-label">Join our global community of learners and teachers.</p>
+            </div>
+            
+            <form id="signupForm">
+                <div class="form-field">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" class="form-input" placeholder="e.g. John Doe" required>
+                </div>
+                <div class="form-field">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" class="form-input" placeholder="e.g. john@example.com" required>
+                </div>
+                <div class="form-field">
+                    <label for="role">Register As</label>
+                    <select id="role" class="form-input" required onchange="toggleTeacherFields()">
+                        <option value="student">Student</option>
+                        <option value="teacher">Teacher (Instructor)</option>
+                    </select>
+                </div>
+
+                <!-- Teacher-specific fields (Hidden by default) -->
+                <div id="teacherFields" style="display: none; border-left: 3px solid var(--primary-blue); padding-left: 15px; margin-bottom: 20px;">
+                    <div class="form-field">
+                        <label for="expertise">Professional Expertise</label>
+                        <input type="text" id="expertise" class="form-input" placeholder="e.g. Web Development, Data Science">
+                    </div>
+                    <div class="form-field">
+                        <label for="experience">Years of Experience</label>
+                        <input type="number" id="experience" class="form-input" placeholder="e.g. 5">
+                    </div>
+                    <div class="form-field">
+                        <label for="bio">Brief Bio / Qualifications</label>
+                        <textarea id="bio" class="form-input" placeholder="Tell us about your background..."></textarea>
+                    </div>
+                    <p class="stat-label" style="font-size: 0.8rem; color: var(--primary-blue);">
+                        * Your instructor account will be pending admin approval.
+                    </p>
+                </div>
+
+                <div class="form-field">
+                    <label for="password">Create Password</label>
+                    <input type="password" id="password" class="form-input" placeholder="••••••••" required>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+            </form>
+            
+            <div class="text-center mt-20">
+                <p class="stat-label">
+                    Already have an account? <a href="login.html" style="color: var(--primary-blue); font-weight: 700; text-decoration: none;">Sign In</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleTeacherFields() {
+            const role = document.getElementById('role').value;
+            const fields = document.getElementById('teacherFields');
+            fields.style.display = (role === 'teacher') ? 'block' : 'none';
+            
+            // Set required attributes based on visibility
+            const teacherInputs = fields.querySelectorAll('input, textarea');
+            teacherInputs.forEach(input => {
+                input.required = (role === 'teacher');
+            });
+        }
+
+        document.getElementById('signupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Account created successfully! Welcome to EduLearn.');
+            window.location.href = 'login.html';
+        });
+
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Categories - Admin Portal</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="../index.html" class="logo">
+                <div class="logo-box"><i data-lucide="graduation-cap"></i></div>
+                <span>EduLearn</span>
+            </a>
+            <div class="user-profile flex-between" style="gap: 15px;">
+                <div class="text-right">
+                    <div style="font-weight: 700;">Admin User</div>
+                    <div class="stat-label">System Administrator</div>
+                </div>
+                <div class="stat-icon" style="background: var(--border-color);"><i data-lucide="shield"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container dashboard-container">
+        <aside class="sidebar">
+            <ul class="sidebar-menu">
+                <li class="sidebar-item"><a href="dashboard.html" class="sidebar-link"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+                <li class="sidebar-item"><a href="manage-courses.html" class="sidebar-link"><i data-lucide="book"></i> Manage Courses</a></li>
+                <li class="sidebar-item"><a href="approvals.html" class="sidebar-link"><i data-lucide="user-check"></i> Instructor Approvals</a></li>
+                <li class="sidebar-item"><a href="categories.html" class="sidebar-link active"><i data-lucide="layers"></i> Categories</a></li>
+                <li class="sidebar-item"><a href="certificates.html" class="sidebar-link"><i data-lucide="award"></i> Certificates</a></li>
+                <li class="sidebar-item mt-20"><a href="../index.html" class="sidebar-link btn-danger"><i data-lucide="log-out"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header class="flex-between mb-20">
+                <h1>Manage Categories</h1>
+                <button class="btn btn-primary" onclick="toggleModal('categoryModal', true)"><i data-lucide="plus"></i> New Category</button>
+            </header>
+
+            <!-- New Category Modal -->
+            <div id="categoryModal" class="flex-center" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 1000; padding: 20px;">
+                <div class="card" style="width: 100%; max-width: 450px; position: relative;">
+                    <button onclick="toggleModal('categoryModal', false)" style="position: absolute; top: 15px; right: 15px; border: none; background: none; cursor: pointer;"><i data-lucide="x"></i></button>
+                    <h2 class="mb-20">Add New Category</h2>
+                    <form onsubmit="event.preventDefault(); alert('New Category Added!'); toggleModal('categoryModal', false);">
+                        <div class="form-field">
+                            <label>Category Name</label>
+                            <input type="text" class="form-input" placeholder="e.g. Artificial Intelligence" required>
+                        </div>
+                        <div class="form-field">
+                            <label>Description</label>
+                            <textarea class="form-input" rows="3" placeholder="Briefly describe this category..."></textarea>
+                        </div>
+                        <div style="display: flex; gap: 12px; justify-content: flex-end; margin-top: 20px;">
+                            <button type="button" class="btn btn-outline" onclick="toggleModal('categoryModal', false)">Cancel</button>
+                            <button type="submit" class="btn btn-primary">Add Category</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <script>
+                function toggleModal(id, show) {
+                    const modal = document.getElementById(id);
+                    modal.style.display = show ? 'flex' : 'none';
+                }
+            </script>
+
+            <div class="stats-grid">
+                <div class="card text-center">
+                    <div class="stat-icon" style="background: #eff6ff; color: #2563eb; margin: 0 auto 10px;"><i data-lucide="code"></i></div>
+                    <h3>Programming</h3>
+                    <p class="stat-label">120 Courses</p>
+                </div>
+                <div class="card text-center">
+                    <div class="stat-icon" style="background: #f0fdf4; color: #10b981; margin: 0 auto 10px;"><i data-lucide="database"></i></div>
+                    <h3>Data Science</h3>
+                    <p class="stat-label">85 Courses</p>
+                </div>
+                <div class="card text-center">
+                    <div class="stat-icon" style="background: #fffbeb; color: #f59e0b; margin: 0 auto 10px;"><i data-lucide="layout"></i></div>
+                    <h3>Design</h3>
+                    <p class="stat-label">64 Courses</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+</html>

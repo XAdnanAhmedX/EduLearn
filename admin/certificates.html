@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate Settings - Admin Portal</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="../index.html" class="logo">
+                <div class="logo-box"><i data-lucide="graduation-cap"></i></div>
+                <span>EduLearn</span>
+            </a>
+            <div class="user-profile flex-between" style="gap: 15px;">
+                <div class="text-right">
+                    <div style="font-weight: 700;">Admin User</div>
+                    <div class="stat-label">System Administrator</div>
+                </div>
+                <div class="stat-icon" style="background: var(--border-color);"><i data-lucide="shield"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container dashboard-container">
+        <aside class="sidebar">
+            <ul class="sidebar-menu">
+                <li class="sidebar-item"><a href="dashboard.html" class="sidebar-link"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+                <li class="sidebar-item"><a href="manage-courses.html" class="sidebar-link"><i data-lucide="book"></i> Manage Courses</a></li>
+                <li class="sidebar-item"><a href="approvals.html" class="sidebar-link"><i data-lucide="user-check"></i> Instructor Approvals</a></li>
+                <li class="sidebar-item"><a href="categories.html" class="sidebar-link"><i data-lucide="layers"></i> Categories</a></li>
+                <li class="sidebar-item"><a href="certificates.html" class="sidebar-link active"><i data-lucide="award"></i> Certificates</a></li>
+                <li class="sidebar-item mt-20"><a href="../index.html" class="sidebar-link btn-danger"><i data-lucide="log-out"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header class="mb-20">
+                <h1>Certificate Management</h1>
+                <p class="stat-label">Customize templates and issue certificates to successful students.</p>
+            </header>
+
+            <!-- Pending Issuance Section -->
+            <section class="mb-20">
+                <h2 class="mb-20">Pending Certificate Issuance</h2>
+                <div class="card list-container">
+                    <div class="list-item" style="background: #f8fafc; font-weight: 700;">
+                        <span>Student Name</span>
+                        <span>Course Completed</span>
+                        <span>Date Finished</span>
+                        <span>Action</span>
+                    </div>
+                    <div class="list-item">
+                        <div style="font-weight: 600;">John Doe</div>
+                        <div class="stat-label">Advanced JavaScript Programming</div>
+                        <div class="stat-label">April 28, 2026</div>
+                        <button class="btn btn-primary btn-sm" onclick="alert('Certificate issued to John Doe!'); this.innerText='Issued'; this.disabled=true; this.style.background='#10b981';">Issue Certificate</button>
+                    </div>
+                    <div class="list-item">
+                        <div style="font-weight: 600;">Emily Rose</div>
+                        <div class="stat-label">UI/UX Masterclass</div>
+                        <div class="stat-label">April 30, 2026</div>
+                        <button class="btn btn-primary btn-sm" onclick="alert('Certificate issued to Emily Rose!'); this.innerText='Issued'; this.disabled=true; this.style.background='#10b981';">Issue Certificate</button>
+                    </div>
+                </div>
+            </section>
+
+            <div class="card" style="max-width: 600px;">
+                <h3>Certificate Template Settings</h3>
+                <p class="stat-label mb-20">Configure the default look for all issued certificates.</p>
+                
+                <form onsubmit="event.preventDefault(); alert('Template Saved!');">
+                    <div class="form-field">
+                        <label>Platform Name (on certificate)</label>
+                        <input type="text" class="form-input" value="EduLearn Academy">
+                    </div>
+                    <div class="form-field">
+                        <label>Signature Label</label>
+                        <input type="text" class="form-input" value="Director of Education">
+                    </div>
+                    <div class="form-field">
+                        <label>Primary Brand Color</label>
+                        <input type="color" class="form-input" style="height: 50px;" value="#2563eb">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Save Changes</button>
+                </form>
+            </div>
+        </main>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+</html>

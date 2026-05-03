@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Quiz - Instructor Portal</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="../index.html" class="logo">
+                <div class="logo-box"><i data-lucide="graduation-cap"></i></div>
+                <span>EduLearn</span>
+            </a>
+            <div class="user-profile flex-between" style="gap: 15px;">
+                <div class="text-right">
+                    <div style="font-weight: 700;">Sarah Smith</div>
+                    <div class="stat-label">Verified Instructor</div>
+                </div>
+                <div class="stat-icon" style="background: var(--border-color);"><i data-lucide="user"></i></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container dashboard-container">
+        <aside class="sidebar">
+            <ul class="sidebar-menu">
+                <li class="sidebar-item"><a href="dashboard.html" class="sidebar-link"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+                <li class="sidebar-item"><a href="courses.html" class="sidebar-link"><i data-lucide="book-open"></i> My Courses</a></li>
+                <li class="sidebar-item"><a href="upload.html" class="sidebar-link"><i data-lucide="upload-cloud"></i> Upload Content</a></li>
+                <li class="sidebar-item"><a href="create-quiz.html" class="sidebar-link active"><i data-lucide="plus-circle"></i> Create Quiz</a></li>
+                <li class="sidebar-item"><a href="grading.html" class="sidebar-link"><i data-lucide="check-square"></i> Mark Submissions</a></li>
+                <li class="sidebar-item mt-20"><a href="../index.html" class="sidebar-link btn-danger"><i data-lucide="log-out"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header class="mb-20">
+                <h1>Create New Quiz</h1>
+                <p class="stat-label">Design interactive assessments for your students.</p>
+            </header>
+
+            <div class="card" style="max-width: 800px;">
+                <form onsubmit="event.preventDefault(); alert('Quiz Saved Successfully!');">
+                    <div class="form-field">
+                        <label>Quiz Title</label>
+                        <input type="text" class="form-input" placeholder="e.g. JavaScript Fundamentals Final">
+                    </div>
+                    <div class="form-field">
+                        <label>Select Course</label>
+                        <select class="form-input">
+                            <option>Advanced JavaScript</option>
+                            <option>Web Design Basics</option>
+                        </select>
+                    </div>
+                    
+                    <hr style="margin: 30px 0; border: 0; border-top: 1px solid var(--border-color);">
+                    
+                    <div class="card" style="background: #f8fafc; border: 1px dashed var(--border-color); margin-bottom: 20px;">
+                        <div class="form-field">
+                            <label>Question 1</label>
+                            <input type="text" class="form-input" placeholder="Enter your question here">
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                            <input type="text" class="form-input" placeholder="Option A">
+                            <input type="text" class="form-input" placeholder="Option B">
+                            <input type="text" class="form-input" placeholder="Option C">
+                            <input type="text" class="form-input" placeholder="Option D">
+                        </div>
+                    </div>
+                    
+                    <button type="button" class="btn btn-outline btn-full mb-20"><i data-lucide="plus"></i> Add Another Question</button>
+                    <button type="submit" class="btn btn-primary btn-full">Save and Publish Quiz</button>
+                </form>
+            </div>
+        </main>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+</html>
