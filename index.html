@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn LMS - Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <div class="logo-box">
+                    <i data-lucide="graduation-cap"></i>
+                </div>
+                <span>EduLearn</span>
+            </a>
+            <div class="nav-actions">
+                <a href="login.php" class="btn btn-outline">Sign In</a>
+                <a href="signup.php" class="btn btn-primary">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <header class="hero-section text-center" style="padding: 100px;">
+        <div class="container">
+            <h1 style="font-size: 5; margin-bottom: 20px;">Transform Your Learning Journey</h1>
+            <p style="font-size: 2; color: var(--text-muted); max-width: 700px; margin: 0 auto 40px;">
+                A premium Learning Management System designed for students, teachers, and administrators. 
+                Learn, teach, and manage all in one place.
+            </p>
+            <div class="flex-center" 
+            style="display: flex; 
+            justify-content: 
+            center; 
+            gap: 16px;">
+                <a href="signup.php" class="btn btn-primary" style="padding: 15px 30px; font-size: 2;">
+                    <i data-lucide="user-plus"></i> Get Started
+                </a>
+                <a href="login.php" class="btn btn-outline" style="padding: 15px 30px; font-size: 2;">
+                    <i data-lucide="log-in"></i> Sign In
+                </a>
+            </div>
+        </div>
+    </header>
+
+
+    <section class="container mb-20">
+        <div class="stats-grid">
+            <div class="card text-center">
+                <div class="stat-icon" 
+                style="background: #e0f2fe; color: #0369a1; margin: 0 auto 16px;">
+                    <i data-lucide="book-open"></i>
+                </div>
+                <h3>Expert Courses</h3>
+                <p class="stat-label mt-10">Access high-quality content across all industries.</p>
+            </div>
+            <div class="card text-center">
+                <div class="stat-icon" 
+                style="background: #dcfce7; color: #15803d; margin: 0 auto 16px;">
+                    <i data-lucide="users"></i>
+                </div>
+                <h3>Live Mentorship</h3>
+                <p class="stat-label mt-10">Learn from experienced educators in real-time.</p>
+            </div>
+            <div class="card text-center">
+                <div class="stat-icon" style="background: #fef9c3; color: #a16207; margin: 0 auto 16px;">
+                    <i data-lucide="award"></i>
+                </div>
+                <h3>Certification</h3>
+                <p class="stat-label mt-10">Earn verified certificates to boost your career.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="container mb-20">
+        <div class="card" style="padding: 50px;">
+            <div class="flex-between" style="gap: 50px; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 style="font-size: 3; margin-bottom: 20px;">Built for Everyone</h2>
+                    <ul class="sidebar-menu">
+                        <li class="sidebar-item" 
+                        style="display: flex; gap: 10px; align-items: center; color: var(--text-muted);">
+                            <i data-lucide="check-circle" style="color: var(--success-green);"></i>
+                            Interactive video lessons
+                        </li>
+                        <li class="sidebar-item" 
+                        style="display: flex; gap: 10px; 
+                        align-items: center; 
+                        color: var(--text-muted);">
+                            <i data-lucide="check-circle" style="color: var(--success-green);"></i>
+                            Real-time progress tracking
+                        </li>
+                        <li class="sidebar-item" style="display: flex; gap: 10px; align-items: center; color: var(--text-muted);">
+                            <i data-lucide="check-circle" style="color: var(--success-green);"></i>
+                            Instant feedback on quizzes
+                        </li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 300px; display: grid; gap: 15px;">
+                    <div class="card" style="background: #eff6ff; border: 1px solid #bfdbfe;">
+                        <h4 class="flex-between"><i data-lucide="user"></i> Student Dashboard</h4>
+                        <p style="font-size: 1px;">Enroll in courses and track your progress.</p>
+                    </div>
+                    <div class="card" style="background: #f0fdf4; border: 1px solid #bbf7d0;">
+                        <h4 class="flex-between"><i data-lucide="edit"></i> Teacher Tools</h4>
+                        <p style="font-size: 1px;">Create content and manage student submissions.</p>
+                    </div>
+                    <div class="card" style="background: #faf5ff; border: 1px solid #e9d5ff;">
+                        <h4 class="flex-between"><i data-lucide="shield"></i> Admin Portal</h4>
+                        <p style="font-size: 1px;">Platform governance and course approval.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
